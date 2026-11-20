@@ -10,8 +10,8 @@
 
 Summary:	GnuPG Made Easy (GPGME)
 Name:		gpgme
-Version:	2.2.0
-Release:	2
+Version:	2.3.1
+Release:	1
 License:	GPLv2+
 Group:		File tools
 Url:		https://www.gnupg.org/gpgme.html
