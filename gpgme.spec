@@ -11,10 +11,10 @@
 Summary:	GnuPG Made Easy (GPGME)
 Name:		gpgme
 Version:	2.3.1
-Release:	1
+Release:	2
 License:	GPLv2+
 Group:		File tools
-Url:		https://www.gnupg.org/gpgme.html
+Url:		https://www.gnupg.org/software/gpgme/index.html
 Source0:	https://gnupg.org/ftp/gcrypt/gpgme/%{name}-%{version}.tar.bz2
 # Long-lived-context trainer: encrypt/decrypt/sign/verify/keylist on mail-sized data
 Source1:	pgo-train.c
